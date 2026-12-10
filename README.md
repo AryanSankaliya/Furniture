@@ -1,16 +1,34 @@
-# React + Vite
+# Furniture
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Furniture is a React shopping experience for browsing furniture products. It includes product detail pages, a cart, a wishlist, and a checkout flow.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Browse the home and shop pages.
+- View individual product details.
+- Add products to the cart and wishlist.
+- Adjust cart quantities, with a five-item limit per product.
+- Continue through the checkout page.
+- Use responsive navigation across the main shopping pages.
 
-## React Compiler
+## Tech stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend:** React, React Router, Vite
+- **UI libraries:** Swiper, React Icons, React Toastify
 
-## Expanding the ESLint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+git clone https://github.com/AryanSankaliya/Furniture.git
+cd Furniture
+npm install
+npm run dev
+```
+
+## Live demo
+
+[Open Furniture](https://furniturevercel.vercel.app/home)
+
+## Repository
+
+[AryanSankaliya/Furniture](https://github.com/AryanSankaliya/Furniture)
